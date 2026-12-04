@@ -1,4 +1,4 @@
-FROM alpine:3.19 AS certs
+FROM alpine:3.25 AS certs
 RUN apk --update add ca-certificates
 
 FROM gcr.io/distroless/base:latest
